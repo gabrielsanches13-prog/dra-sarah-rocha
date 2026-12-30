@@ -225,7 +225,7 @@ function Hero() {
             {[
               { n: '+15', label: 'Anos de experiência' },
               { n: '100%', label: 'Atendimento individualizado' },
-              { n: '6', label: 'Áreas de atuação' },
+              { n: '8', label: 'Áreas de atuação' },
               { n: 'BC+', label: 'Presencial e online' },
             ].map(({ n, label }) => (
               <div key={n} className="text-center md:text-left">
@@ -352,15 +352,61 @@ function Sobre() {
   )
 }
 
+// ── Abordagem ─────────────────────────────────
+function Abordagem() {
+  return (
+    <section className="py-24 px-6" style={{ background: C.cream }}>
+      <div className="max-w-6xl mx-auto">
+        <div className="flex flex-col md:flex-row gap-12 md:gap-16 items-center">
+
+          {/* Texto — desktop: esquerda; mobile: topo */}
+          <div className="w-full md:w-auto md:flex-1 reveal-left">
+            <p style={{ fontFamily: 'Ysabeau Infant, sans-serif', fontSize: '11px', letterSpacing: '0.3em', textTransform: 'uppercase', color: C.accent, marginBottom: 12 }}>
+              Conheça a Abordagem
+            </p>
+            <h2 className="font-serif" style={{ fontSize: 'clamp(2rem, 4vw, 3rem)', color: C.royal, lineHeight: 1.2, fontWeight: 400, marginBottom: 20 }}>
+              Como eu trabalho
+            </h2>
+            <div className="divider" style={{ marginBottom: 24, display: 'block' }} />
+            <p className="font-serif" style={{ fontSize: '1.1rem', color: C.brown, fontStyle: 'italic', lineHeight: 1.8 }}>
+              Um minuto para entender a minha forma de cuidar de você.
+            </p>
+          </div>
+
+          {/* Vídeo — desktop: direita (360px centrado); mobile: largura total */}
+          <div className="abordagem-video-wrap w-full md:w-auto reveal-right"
+            style={{ flexShrink: 0 }}>
+            <video
+              src="/videos/sarah-abordagem.mp4"
+              controls
+              playsInline
+              preload="metadata"
+              style={{
+                display: 'block',
+                width: '100%',
+                borderRadius: 4,
+                border: `1px solid rgba(161,126,93,0.3)`,
+              }}
+            />
+          </div>
+
+        </div>
+      </div>
+    </section>
+  )
+}
+
 // ── Serviços ──────────────────────────────────
 function Servicos() {
   const items = [
-    { cor: C.royal,                titulo: 'Nutrologia Clínica',          desc: 'Avaliação metabólica completa, composição corporal, suplementação estratégica e alimentação funcional adaptada à sua rotina.', num: '01' },
-    { cor: C.teal,                 titulo: 'Emagrecimento com Saúde',     desc: 'Protocolos individualizados que respeitam o seu metabolismo, sem efeito sanfona e com foco em saúde duradoura.', num: '02' },
-    { cor: C.rose,                 titulo: 'Equilíbrio Hormonal',         desc: 'Avaliação e reposição hormonal com base em evidências científicas, respeitando o seu ritmo e histórico.', num: '03' },
-    { cor: C.brown,                titulo: 'Medicina Esportiva',          desc: 'Performance e recuperação para atletas e praticantes de atividade física que querem ir além dos limites.', num: '04' },
-    { cor: '#1a2640',              titulo: 'Saúde Preventiva',            desc: 'Longevidade ativa: prevenção de doenças crônicas, anti-aging e qualidade de vida para as próximas décadas.', num: '05' },
-    { cor: '#3d5a55',              titulo: 'Estética Corporal Integrada', desc: 'Procedimentos estéticos integrados ao processo de saúde: bioestimuladores de colágeno e preenchimento corporal.', num: '06' },
+    { cor: C.royal,   num: '01', titulo: 'Nutrologia Clínica',          chamada: 'Quando o corpo não responde, o problema quase nunca é falta de esforço.', desc: 'Aqui eu investigo metabolismo, inflamação, vitaminas, resistência, intestino e rotina, para entender por que o seu corpo não funciona como deveria e o que precisa ser ajustado para que ele volte ao equilíbrio.' },
+    { cor: C.teal,    num: '02', titulo: 'Emagrecimento com Saúde',     chamada: '',                                                                          desc: 'Protocolos individualizados que respeitam o seu metabolismo, sem efeito sanfona e com foco em saúde duradoura.' },
+    { cor: C.rose,    num: '03', titulo: 'Equilíbrio Hormonal',         chamada: 'Hormônios não são vilões e nem solução mágica, mas são necessários.',       desc: 'Quando indicados, são usados com critério, contexto e acompanhamento, para devolver equilíbrio e qualidade de vida. Nunca para forçar o corpo além do que ele sustenta.' },
+    { cor: C.brown,   num: '04', titulo: 'Medicina Esportiva',          chamada: 'Nem sempre é sobre treinar mais. É sobre preparar melhor o corpo.',         desc: 'Utilizo a medicina do esporte para melhorar força, disposição, recuperação e performance, respeitando o seu nível, a sua fase de vida e os seus limites reais.' },
+    { cor: '#2d3a5a', num: '05', titulo: 'Lipedema',                    chamada: 'Quando o ganho de volume, a dor e a inflamação não seguem a lógica comum.', desc: 'O cuidado vai além da estética: envolve diagnóstico correto, manejo metabólico, controle inflamatório e estratégias que respeitam o corpo feminino, sem promessas irreais.' },
+    { cor: '#3a4a3a', num: '06', titulo: 'Disbiose Intestinal',         chamada: 'Porque um intestino desregulado impacta tudo: energia, imunidade, inflamação, peso e até o humor.', desc: 'Aqui o nosso foco é restaurar a função, não empilhar suplementos. O intestino volta a trabalhar a favor do corpo e não contra ele.' },
+    { cor: '#1a2640', num: '07', titulo: 'Saúde Preventiva',            chamada: '',                                                                          desc: 'Longevidade ativa: prevenção de doenças crônicas, anti-aging e qualidade de vida para as próximas décadas.' },
+    { cor: '#3d5a55', num: '08', titulo: 'Estética Corporal Integrada', chamada: '',                                                                          desc: 'Procedimentos estéticos integrados ao processo de saúde: bioestimuladores de colágeno e preenchimento corporal.' },
   ]
 
   return (
@@ -378,10 +424,10 @@ function Servicos() {
           </p>
         </div>
 
-        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
           {items.map((item, i) => (
             <div key={i}
-              className={`card-gold reveal delay-${(i % 3 + 1) * 100} p-8 cursor-default`}
+              className={`card-gold reveal delay-${(i % 4 + 1) * 100} p-8 cursor-default`}
               style={{ background: item.cor }}>
               <p style={{ fontFamily: 'Ysabeau Infant, sans-serif', fontSize: '11px', letterSpacing: '0.2em', color: C.accent, opacity: 0.7, marginBottom: 20 }}>
                 {item.num}
@@ -390,6 +436,11 @@ function Servicos() {
                 {item.titulo}
               </h3>
               <div className="divider" style={{ marginBottom: 14, display: 'block' }} />
+              {item.chamada ? (
+                <p className="font-serif" style={{ fontSize: '0.95rem', color: C.accent, fontStyle: 'italic', lineHeight: 1.6, marginBottom: 12 }}>
+                  {item.chamada}
+                </p>
+              ) : null}
               <p style={{ fontFamily: 'Ysabeau Infant, sans-serif', fontSize: '14px', color: 'rgba(247,243,239,0.65)', lineHeight: 1.75 }}>
                 {item.desc}
               </p>
@@ -517,7 +568,7 @@ function Galeria() {
             <p className="font-serif" style={{ fontSize: 'clamp(1.2rem, 2vw, 1.5rem)', fontStyle: 'italic', color: 'rgba(247,243,239,0.7)', lineHeight: 1.5, marginBottom: 20 }}>
               {s.sub}
             </p>
-            <p style={{ fontFamily: 'Ysabeau Infant, sans-serif', fontSize: '17px', color: 'rgba(247,243,239,0.45)', lineHeight: 2.0, maxWidth: 400 }}>
+            <p style={{ fontFamily: 'Ysabeau Infant, sans-serif', fontSize: '17px', color: 'rgba(247,243,239,0.45)', lineHeight: 2.0, maxWidth: 520 }}>
               {s.text}
             </p>
           </div>
@@ -662,17 +713,17 @@ function Contato() {
               <p style={tituloStyle}>Presencial</p>
               <div className="divider" style={{ marginBottom: 14, display: 'block', margin: '0 auto 14px' }} />
               <p className="font-serif text-white/60 whitespace-pre-line" style={infoStyle}>
-                Nude Clinic{'\n'}Rua Miguel Matête{'\n'}Sala 3 — Balneário Camboriú, SC
+                Nude Clinic{'\n'}Rua Miguel Matte, 10 - Sala 03{'\n'}Pioneiros, Balneário Camboriú, SC{'\n'}CEP 88331-030
               </p>
             </div>
             <div className="mt-6 flex flex-col items-center gap-3">
-              <a href="https://www.google.com/maps/dir/?api=1&destination=Nude%20Clinic%20Balne%C3%A1rio%20Cambori%C3%BA"
+              <a href="https://www.google.com/maps/dir/?api=1&destination=Nude%20Clinic%20Rua%20Miguel%20Matte%2010%20Sala%2003%20Pioneiros%20Balneario%20Camboriu%20SC"
                 target="_blank" rel="noopener noreferrer"
                 className="btn-accent"
                 style={{ fontFamily: 'Ysabeau Infant, sans-serif', display: 'inline-block', padding: '10px 24px', background: C.accent, color: C.royal, fontSize: '10px', letterSpacing: '0.15em', textTransform: 'uppercase', textDecoration: 'none', fontWeight: 600 }}>
                 Como Chegar
               </a>
-              <a href="https://www.google.com/maps/search/?api=1&query=Nude%20Clinic%20Balne%C3%A1rio%20Cambori%C3%BA"
+              <a href="https://www.google.com/maps/search/?api=1&query=Nude%20Clinic%20Rua%20Miguel%20Matte%2010%20Sala%2003%20Pioneiros%20Balneario%20Camboriu%20SC"
                 target="_blank" rel="noopener noreferrer"
                 style={{ fontFamily: 'Ysabeau Infant, sans-serif', fontSize: '11px', letterSpacing: '0.1em', textTransform: 'uppercase', color: 'rgba(161,126,93,0.5)', textDecoration: 'none' }}
                 onMouseEnter={e => e.target.style.color = C.accent}
@@ -680,12 +731,30 @@ function Contato() {
                 Abrir no Google Maps ↗
               </a>
             </div>
+            {/* Bloco Google */}
+            <div style={{ marginTop: 24, paddingTop: 20, borderTop: '1px solid rgba(161,126,93,0.2)' }}>
+              <p style={{ fontFamily: 'Ysabeau Infant, sans-serif', fontSize: '11px', letterSpacing: '0.15em', textTransform: 'uppercase', color: 'rgba(247,243,239,0.35)', marginBottom: 6 }}>
+                Google Maps
+              </p>
+              <p style={{ fontFamily: 'Playfair Display, serif', fontSize: '1.6rem', color: C.accent, fontWeight: 700, lineHeight: 1, marginBottom: 4 }}>
+                4,9 ★
+              </p>
+              <p style={{ fontFamily: 'Ysabeau Infant, sans-serif', fontSize: '13px', color: 'rgba(247,243,239,0.45)', marginBottom: 14 }}>
+                38 avaliações no Google
+              </p>
+              <a href="https://www.google.com/maps/search/?api=1&query=Nude%20Clinic%20Rua%20Miguel%20Matte%2010%20Sala%2003%20Pioneiros%20Balneario%20Camboriu%20SC"
+                target="_blank" rel="noopener noreferrer"
+                className="btn-accent"
+                style={{ fontFamily: 'Ysabeau Infant, sans-serif', display: 'inline-block', padding: '8px 20px', background: C.accent, color: C.royal, fontSize: '10px', letterSpacing: '0.12em', textTransform: 'uppercase', textDecoration: 'none', fontWeight: 600 }}>
+                Ver Avaliações no Google
+              </a>
+            </div>
           </div>
 
           {/* Mapa embutido */}
           <div style={{ borderRadius: 4, overflow: 'hidden', border: '1px solid rgba(161,126,93,0.3)', minHeight: 280 }}>
             <iframe
-              src="https://www.google.com/maps?q=Nude%20Clinic%20Balne%C3%A1rio%20Cambori%C3%BA&output=embed"
+              src="https://www.google.com/maps?q=Nude%20Clinic%20Rua%20Miguel%20Matte%2010%20Sala%2003%20Pioneiros%20Balneario%20Camboriu%20SC&output=embed"
               title="Mapa da Nude Clinic, Balneário Camboriú"
               loading="lazy"
               allowFullScreen
@@ -742,6 +811,7 @@ export default function App() {
       <Hero />
       <Diferenciais />
       <Sobre />
+      <Abordagem />
       <Servicos />
       <Manifesto />
       <Galeria />

@@ -146,6 +146,17 @@ body {
   clip-path: polygon(8% 0%, 92% 0%, 100% 8%, 100% 92%, 92% 100%, 8% 100%, 0% 92%, 0% 8%);
 }
 
+/* ── Vídeo abordagem — desktop: 360px centrado ── */
+@media (min-width: 769px) {
+  .abordagem-video-wrap {
+    width: 360px !important;
+  }
+  .abordagem-video-wrap video {
+    width: 360px;
+    max-width: 100%;
+  }
+}
+
 /* ── Ajustes mobile (max 768px) ──────────────── */
 @media (max-width: 768px) {
 
