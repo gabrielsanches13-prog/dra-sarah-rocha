@@ -381,6 +381,7 @@ function Abordagem() {
             style={{ flexShrink: 0 }}>
             <video
               src="/videos/sarah-abordagem.mp4"
+              poster={sarahSobre}
               controls
               playsInline
               preload="metadata"
@@ -389,6 +390,7 @@ function Abordagem() {
                 width: '100%',
                 borderRadius: 4,
                 border: `1px solid rgba(161,126,93,0.3)`,
+                background: C.royal,
               }}
             />
           </div>
