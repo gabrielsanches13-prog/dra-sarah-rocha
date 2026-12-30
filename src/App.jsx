@@ -543,10 +543,12 @@ function Galeria() {
 // ── Depoimentos ───────────────────────────────
 function Depoimentos() {
   const items = [
-    { nome: 'Ana Luiza', idade: 34, texto: 'A Dra. Sarah me devolveu algo que eu não sabia que tinha perdido: a clareza sobre o meu próprio corpo. Cada consulta é uma aula e um acolhimento ao mesmo tempo.' },
-    { nome: 'Carlos Eduardo', idade: 41, texto: 'Depois de anos tentando emagrecer de forma sustentável, finalmente encontrei uma médica que trata o problema de verdade, não os sintomas. Recomendo sem hesitar.' },
-    { nome: 'Pâmela', idade: 35, texto: 'O que me surpreendeu foi a atenção ao detalhe. Ela lembrava de cada coisa que eu tinha contado na consulta anterior. Me sinto cuidada de verdade.' },
-    { nome: 'Letícia', idade: 38, texto: 'Nunca imaginei que medicina poderia ser assim. Ela trata você como pessoa, não como um prontuário. Resultados reais com acompanhamento real.' },
+    { nome: 'Ana Carolina Cravo', sub: 'Local Guide · 5 meses atrás', texto: 'A Dra Sarah é muito atenciosa, pede todos os exames necessários e realiza o atendimento individualizado com muito critério para cada paciente. Já me consulto com ela há 2 anos e tenho sempre ótimos resultados.' },
+    { nome: 'Lais Guimarães', sub: '2 meses atrás', texto: 'A Dra. Sarah foi uma grata surpresa para mim, não só como profissional como ser humano que ela é. Sua expertise e sua conduta ética foram além do que eu esperava.' },
+    { nome: 'Leonardo Planejamento Jurídico', sub: '5 meses atrás', texto: 'Profissional espetacular! Recomendo a todos! Paciente, dedicada, inteligente demais e preocupada em fornecer o melhor!' },
+    { nome: 'Karol Baptista', sub: '2 meses atrás', texto: 'Muito atenciosa. Superou minhas expectativas!! E mudou minha vida pra melhor. Nunca havia passado por uma consulta assim antes!!' },
+    { nome: 'Lheiner Roberts', sub: '3 semanas atrás', texto: 'Atenciosa, cuidadosa, detalhista. Super recomendo a Dra. Sarah e mega feliz com meu resultado.' },
+    { nome: 'Aurea Peralta', sub: '2 meses atrás', texto: 'Uma profissional de muita excelência no que faz, maravilhosa — super indico.' },
   ]
 
   return (
@@ -561,7 +563,7 @@ function Depoimentos() {
           </h2>
         </div>
 
-        <div className="grid sm:grid-cols-2 gap-8">
+        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
           {items.map((item, i) => (
             <div key={i}
               className={`reveal delay-${(i % 2 + 1) * 100} p-8 border`}
@@ -571,9 +573,14 @@ function Depoimentos() {
               </p>
               <div className="flex items-center gap-3">
                 <div style={{ width: 32, height: 1, background: C.accent }} />
-                <p style={{ fontFamily: 'Ysabeau Infant, sans-serif', fontSize: '12px', color: C.accent, letterSpacing: '0.1em', textTransform: 'uppercase' }}>
-                  {item.nome}, {item.idade} anos
-                </p>
+                <div>
+                  <p style={{ fontFamily: 'Ysabeau Infant, sans-serif', fontSize: '12px', color: C.accent, letterSpacing: '0.1em', textTransform: 'uppercase' }}>
+                    {item.nome}
+                  </p>
+                  <p style={{ fontFamily: 'Ysabeau Infant, sans-serif', fontSize: '11px', color: 'rgba(75,49,44,0.45)', letterSpacing: '0.05em', marginTop: 2 }}>
+                    {item.sub} · ★★★★★
+                  </p>
+                </div>
               </div>
             </div>
           ))}
