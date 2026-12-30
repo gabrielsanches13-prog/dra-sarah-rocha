@@ -58,7 +58,7 @@ function LogoWordmark({ light = true, compact = false }) {
         {compact ? 'Dra. Sarah Rocha' : 'Sarah Rocha'}
       </p>
       <p style={{ fontFamily: 'Ysabeau Infant, system-ui, sans-serif', fontSize: '9px', letterSpacing: '0.18em', color: subColor, textTransform: 'uppercase' }}>
-        Médica Nutróloga
+        Nutrologia Esportiva
       </p>
     </div>
   )
@@ -194,7 +194,7 @@ function Hero() {
               Dra. Sarah Rocha
             </h1>
             <p style={{ fontFamily: 'Ysabeau Infant, sans-serif', fontSize: '13px', letterSpacing: '0.25em', textTransform: 'uppercase', color: 'rgba(247,243,239,0.55)', marginBottom: 28 }}>
-              Médica Nutróloga
+              Nutrologia Esportiva
             </p>
           </div>
 
@@ -791,7 +791,7 @@ function Footer() {
         </p>
       </div>
       <p style={{ fontFamily: 'Ysabeau Infant, sans-serif', fontSize: '11px', letterSpacing: '0.15em', textTransform: 'uppercase', color: 'rgba(247,243,239,0.25)' }}>
-        © 2026 Dra. Sarah Rocha · Médica Nutróloga · CRM 37343
+        © 2026 Dra. Sarah Rocha · Emagrecimento e Estética Corporal · CRM 37343
       </p>
       <p style={{ fontFamily: 'Ysabeau Infant, sans-serif', fontSize: '10px', color: 'rgba(247,243,239,0.15)', marginTop: 6 }}>
         Balneário Camboriú, SC · Atendimento presencial e online
