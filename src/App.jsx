@@ -58,7 +58,7 @@ function LogoWordmark({ light = true, compact = false }) {
         {compact ? 'Dra. Sarah Rocha' : 'Sarah Rocha'}
       </p>
       <p style={{ fontFamily: 'Ysabeau Infant, system-ui, sans-serif', fontSize: '9px', letterSpacing: '0.18em', color: subColor, textTransform: 'uppercase' }}>
-        Nutrologia Esportiva
+        Nutrologia e Harmonização Corporal
       </p>
     </div>
   )
