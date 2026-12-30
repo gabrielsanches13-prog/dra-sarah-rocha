@@ -134,7 +134,7 @@ function Navbar() {
         <LogoWordmark light compact />
       </div>
       <div className="hidden md:flex items-center gap-8">
-        {['Sobre', 'Serviços', 'Depoimentos', 'Contato'].map(item => (
+        {['Sobre', 'Serviços', 'Contato'].map(item => (
           <a key={item} href={`#${item.toLowerCase()}`}
             className="btn-outline-accent"
             style={{ fontFamily: 'Ysabeau Infant, sans-serif', fontSize: '13px', letterSpacing: '0.1em', textTransform: 'uppercase', color: 'rgba(247,243,239,0.65)', textDecoration: 'none', transition: 'color 0.3s ease' }}
@@ -591,56 +591,6 @@ function Galeria() {
   )
 }
 
-// ── Depoimentos ───────────────────────────────
-function Depoimentos() {
-  const items = [
-    { nome: 'Ana Carolina Cravo', sub: 'Local Guide · 5 meses atrás', texto: 'A Dra Sarah é muito atenciosa, pede todos os exames necessários e realiza o atendimento individualizado com muito critério para cada paciente. Já me consulto com ela há 2 anos e tenho sempre ótimos resultados.' },
-    { nome: 'Lais Guimarães', sub: '2 meses atrás', texto: 'A Dra. Sarah foi uma grata surpresa para mim, não só como profissional como ser humano que ela é. Sua expertise e sua conduta ética foram além do que eu esperava.' },
-    { nome: 'Leonardo Planejamento Jurídico', sub: '5 meses atrás', texto: 'Profissional espetacular! Recomendo a todos! Paciente, dedicada, inteligente demais e preocupada em fornecer o melhor!' },
-    { nome: 'Karol Baptista', sub: '2 meses atrás', texto: 'Muito atenciosa. Superou minhas expectativas!! E mudou minha vida pra melhor. Nunca havia passado por uma consulta assim antes!!' },
-    { nome: 'Lheiner Roberts', sub: '3 semanas atrás', texto: 'Atenciosa, cuidadosa, detalhista. Super recomendo a Dra. Sarah e mega feliz com meu resultado.' },
-    { nome: 'Aurea Peralta', sub: '2 meses atrás', texto: 'Uma profissional de muita excelência no que faz, maravilhosa — super indico.' },
-  ]
-
-  return (
-    <section id="depoimentos" className="py-24 px-6" style={{ background: C.cream }}>
-      <div className="max-w-6xl mx-auto">
-        <div className="text-center mb-16 reveal">
-          <p style={{ fontFamily: 'Ysabeau Infant, sans-serif', fontSize: '11px', letterSpacing: '0.3em', textTransform: 'uppercase', color: C.accent, marginBottom: 12 }}>
-            Relatos
-          </p>
-          <h2 className="font-serif" style={{ fontSize: 'clamp(2.2rem, 4vw, 3.2rem)', color: C.royal, lineHeight: 1.2, fontWeight: 400 }}>
-            O que dizem as pacientes
-          </h2>
-        </div>
-
-        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
-          {items.map((item, i) => (
-            <div key={i}
-              className={`reveal delay-${(i % 2 + 1) * 100} p-8 border`}
-              style={{ borderColor: 'rgba(75,49,44,0.2)', background: 'rgba(255,255,255,0.5)' }}>
-              <p className="font-serif" style={{ fontSize: '1.05rem', color: C.brown, fontStyle: 'italic', lineHeight: 1.8, marginBottom: 20 }}>
-                "{item.texto}"
-              </p>
-              <div className="flex items-center gap-3">
-                <div style={{ width: 32, height: 1, background: C.accent }} />
-                <div>
-                  <p style={{ fontFamily: 'Ysabeau Infant, sans-serif', fontSize: '12px', color: C.accent, letterSpacing: '0.1em', textTransform: 'uppercase' }}>
-                    {item.nome}
-                  </p>
-                  <p style={{ fontFamily: 'Ysabeau Infant, sans-serif', fontSize: '11px', color: 'rgba(75,49,44,0.45)', letterSpacing: '0.05em', marginTop: 2 }}>
-                    {item.sub} · ★★★★★
-                  </p>
-                </div>
-              </div>
-            </div>
-          ))}
-        </div>
-      </div>
-    </section>
-  )
-}
-
 // ── CTA ───────────────────────────────────────
 function CTA() {
   return (
@@ -815,7 +765,6 @@ export default function App() {
       <Servicos />
       <Manifesto />
       <Galeria />
-      <Depoimentos />
       <CTA />
       <Contato />
       <Footer />
