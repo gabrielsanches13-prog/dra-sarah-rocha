@@ -241,17 +241,19 @@ function Hero() {
         </div>
       </div>
 
-      <a href="#sobre"
-        className="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2"
-        style={{ color: C.accent, zIndex: 10, textDecoration: 'none', transition: 'opacity 0.4s ease', opacity: 0.85, animation: 'scrollPulse 2.4s ease-in-out infinite' }}
-        onMouseEnter={e => e.currentTarget.style.opacity = '1'}
-        onMouseLeave={e => e.currentTarget.style.opacity = '0.85'}>
-        <span style={{ fontFamily: 'Ysabeau Infant, sans-serif', fontSize: '10px', letterSpacing: '0.22em', textTransform: 'uppercase' }}>scroll</span>
-        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
-          <circle cx="10" cy="10" r="9" stroke="currentColor" strokeWidth="0.8" strokeOpacity="0.4"/>
-          <path d="M10 6v8M6.5 11l3.5 3.5 3.5-3.5" stroke="currentColor" strokeWidth="1.3" strokeLinecap="round" strokeLinejoin="round"/>
-        </svg>
-      </a>
+      <div className="absolute bottom-8 left-0 right-0 flex justify-center" style={{ zIndex: 10 }}>
+        <a href="#sobre"
+          className="flex flex-col items-center gap-2"
+          style={{ color: C.accent, textDecoration: 'none', transition: 'opacity 0.4s ease', opacity: 0.85, animation: 'scrollPulse 2.4s ease-in-out infinite' }}
+          onMouseEnter={e => e.currentTarget.style.opacity = '1'}
+          onMouseLeave={e => e.currentTarget.style.opacity = '0.85'}>
+          <span style={{ fontFamily: 'Ysabeau Infant, sans-serif', fontSize: '10px', letterSpacing: '0.22em', textTransform: 'uppercase' }}>scroll</span>
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+            <circle cx="10" cy="10" r="9" stroke="currentColor" strokeWidth="0.8" strokeOpacity="0.4"/>
+            <path d="M10 6v8M6.5 11l3.5 3.5 3.5-3.5" stroke="currentColor" strokeWidth="1.3" strokeLinecap="round" strokeLinejoin="round"/>
+          </svg>
+        </a>
+      </div>
     </section>
   )
 }
